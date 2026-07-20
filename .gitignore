@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+kannada_env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated audio
+audio/input.wav
+audio/input16.wav
+audio/input_16k.wav
+audio/output.wav
+audio/test.wav
+
+# Build / package files
+*.egg-info/
+build/
+dist/
+
+# Logs
+*.log
